@@ -1,0 +1,758 @@
+{
+    "metadata": {
+        "project": "DogMatch",
+        "version": "1.0",
+        "reference_country": "United States",
+        "currency": "USD",
+        "scale_note": "Breed characteristics were compiled from reputable canine references, primarily the American Kennel Club (AKC), with additional general pet-care information from sources such as the ASPCA. Qualitative information from these sources was normalized into a 1-5 scale to provide a consistent data structure across breeds.",
+        "scale": {
+            "1": "very low / poor fit / minimal",
+            "2": "low",
+            "3": "moderate",
+            "4": "high / good",
+            "5": "very high / excellent"
+        }
+    },
+    "breeds": [
+        {
+            "name": "French Bulldog",
+            "size": "small",
+            "exercise": {
+                "min_minutes": 20,
+                "ideal_minutes": 30
+            },
+            "energy_level": 2,
+            "mental_stimulation": 3,
+            "apartment_suitability": 5,
+            "yard_need": 1,
+            "alone_tolerance": 2,
+            "experience_required": 2,
+            "trainability": 3,
+            "family": {
+                "children": 4,
+                "other_dogs": 4,
+                "cats_small_pets": 4
+            },
+            "shedding": 3,
+            "barking": 2,
+            "grooming": 2,
+            "climate": {
+                "hot": 1,
+                "warm_mild": 3,
+                "cool": 4,
+                "cold": 3
+            },
+            "weight_lb": {
+                "min": 16,
+                "max": 28
+            },
+            "lifespan_years": {
+                "min": 10,
+                "max": 12
+            }
+        },
+        {
+            "name": "Chihuahua",
+            "size": "small",
+            "exercise": {
+                "min_minutes": 20,
+                "ideal_minutes": 30
+            },
+            "energy_level": 3,
+            "mental_stimulation": 3,
+            "apartment_suitability": 5,
+            "yard_need": 1,
+            "alone_tolerance": 3,
+            "experience_required": 2,
+            "trainability": 3,
+            "family": {
+                "children": 2,
+                "other_dogs": 3,
+                "cats_small_pets": 3
+            },
+            "shedding": 2,
+            "barking": 4,
+            "grooming": 2,
+            "climate": {
+                "hot": 4,
+                "warm_mild": 5,
+                "cool": 3,
+                "cold": 1
+            },
+            "weight_lb": {
+                "min": 3,
+                "max": 6
+            },
+            "lifespan_years": {
+                "min": 14,
+                "max": 16
+            }
+        },
+        {
+            "name": "Pomeranian",
+            "size": "small",
+            "exercise": {
+                "min_minutes": 30,
+                "ideal_minutes": 45
+            },
+            "energy_level": 3,
+            "mental_stimulation": 4,
+            "apartment_suitability": 5,
+            "yard_need": 1,
+            "alone_tolerance": 3,
+            "experience_required": 2,
+            "trainability": 4,
+            "family": {
+                "children": 3,
+                "other_dogs": 3,
+                "cats_small_pets": 3
+            },
+            "shedding": 4,
+            "barking": 4,
+            "grooming": 4,
+            "climate": {
+                "hot": 2,
+                "warm_mild": 4,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 3,
+                "max": 7
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 16
+            }
+        },
+        {
+            "name": "Dachshund",
+            "size": "small",
+            "exercise": {
+                "min_minutes": 45,
+                "ideal_minutes": 60
+            },
+            "energy_level": 3,
+            "mental_stimulation": 4,
+            "apartment_suitability": 5,
+            "yard_need": 2,
+            "alone_tolerance": 2,
+            "experience_required": 3,
+            "trainability": 3,
+            "family": {
+                "children": 3,
+                "other_dogs": 3,
+                "cats_small_pets": 2
+            },
+            "shedding": 3,
+            "barking": 4,
+            "grooming": 2,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 4,
+                "cold": 2
+            },
+            "weight_lb": {
+                "min": 11,
+                "max": 32
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 16
+            }
+        },
+        {
+            "name": "Maltese",
+            "size": "small",
+            "exercise": {
+                "min_minutes": 20,
+                "ideal_minutes": 30
+            },
+            "energy_level": 2,
+            "mental_stimulation": 3,
+            "apartment_suitability": 5,
+            "yard_need": 1,
+            "alone_tolerance": 2,
+            "experience_required": 1,
+            "trainability": 4,
+            "family": {
+                "children": 4,
+                "other_dogs": 3,
+                "cats_small_pets": 4
+            },
+            "shedding": 1,
+            "barking": 3,
+            "grooming": 5,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 3,
+                "cold": 2
+            },
+            "weight_lb": {
+                "min": 4,
+                "max": 7
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 15
+            }
+        },
+        {
+            "name": "Pug",
+            "size": "small",
+            "exercise": {
+                "min_minutes": 20,
+                "ideal_minutes": 30
+            },
+            "energy_level": 2,
+            "mental_stimulation": 3,
+            "apartment_suitability": 5,
+            "yard_need": 1,
+            "alone_tolerance": 2,
+            "experience_required": 2,
+            "trainability": 3,
+            "family": {
+                "children": 4,
+                "other_dogs": 4,
+                "cats_small_pets": 4
+            },
+            "shedding": 4,
+            "barking": 2,
+            "grooming": 2,
+            "climate": {
+                "hot": 1,
+                "warm_mild": 3,
+                "cool": 4,
+                "cold": 3
+            },
+            "weight_lb": {
+                "min": 14,
+                "max": 18
+            },
+            "lifespan_years": {
+                "min": 13,
+                "max": 15
+            }
+        },
+        {
+            "name": "Yorkshire Terrier",
+            "size": "small",
+            "exercise": {
+                "min_minutes": 30,
+                "ideal_minutes": 45
+            },
+            "energy_level": 3,
+            "mental_stimulation": 4,
+            "apartment_suitability": 5,
+            "yard_need": 1,
+            "alone_tolerance": 3,
+            "experience_required": 2,
+            "trainability": 3,
+            "family": {
+                "children": 3,
+                "other_dogs": 3,
+                "cats_small_pets": 3
+            },
+            "shedding": 1,
+            "barking": 4,
+            "grooming": 5,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 3,
+                "cold": 2
+            },
+            "weight_lb": {
+                "min": 4,
+                "max": 7
+            },
+            "lifespan_years": {
+                "min": 11,
+                "max": 15
+            }
+        },
+        {
+            "name": "Standard Poodle",
+            "size": "large",
+            "exercise": {
+                "min_minutes": 60,
+                "ideal_minutes": 90
+            },
+            "energy_level": 4,
+            "mental_stimulation": 5,
+            "apartment_suitability": 3,
+            "yard_need": 3,
+            "alone_tolerance": 2,
+            "experience_required": 2,
+            "trainability": 5,
+            "family": {
+                "children": 5,
+                "other_dogs": 4,
+                "cats_small_pets": 4
+            },
+            "shedding": 1,
+            "barking": 3,
+            "grooming": 5,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 40,
+                "max": 70
+            },
+            "lifespan_years": {
+                "min": 10,
+                "max": 18
+            }
+        },
+        {
+            "name": "Beagle",
+            "size": "medium",
+            "exercise": {
+                "min_minutes": 45,
+                "ideal_minutes": 60
+            },
+            "energy_level": 4,
+            "mental_stimulation": 4,
+            "apartment_suitability": 3,
+            "yard_need": 3,
+            "alone_tolerance": 2,
+            "experience_required": 3,
+            "trainability": 3,
+            "family": {
+                "children": 5,
+                "other_dogs": 5,
+                "cats_small_pets": 2
+            },
+            "shedding": 3,
+            "barking": 5,
+            "grooming": 2,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 20,
+                "max": 30
+            },
+            "lifespan_years": {
+                "min": 10,
+                "max": 15
+            }
+        },
+        {
+            "name": "Border Collie",
+            "size": "medium",
+            "exercise": {
+                "min_minutes": 90,
+                "ideal_minutes": 120
+            },
+            "energy_level": 5,
+            "mental_stimulation": 5,
+            "apartment_suitability": 2,
+            "yard_need": 5,
+            "alone_tolerance": 1,
+            "experience_required": 4,
+            "trainability": 5,
+            "family": {
+                "children": 4,
+                "other_dogs": 4,
+                "cats_small_pets": 3
+            },
+            "shedding": 3,
+            "barking": 3,
+            "grooming": 3,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 30,
+                "max": 55
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 15
+            }
+        },
+        {
+            "name": "Australian Shepherd",
+            "size": "medium",
+            "exercise": {
+                "min_minutes": 90,
+                "ideal_minutes": 120
+            },
+            "energy_level": 5,
+            "mental_stimulation": 5,
+            "apartment_suitability": 2,
+            "yard_need": 5,
+            "alone_tolerance": 1,
+            "experience_required": 4,
+            "trainability": 5,
+            "family": {
+                "children": 4,
+                "other_dogs": 4,
+                "cats_small_pets": 3
+            },
+            "shedding": 4,
+            "barking": 3,
+            "grooming": 3,
+            "climate": {
+                "hot": 2,
+                "warm_mild": 4,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 40,
+                "max": 65
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 15
+            }
+        },
+        {
+            "name": "Cocker Spaniel",
+            "size": "medium",
+            "exercise": {
+                "min_minutes": 45,
+                "ideal_minutes": 60
+            },
+            "energy_level": 4,
+            "mental_stimulation": 4,
+            "apartment_suitability": 4,
+            "yard_need": 2,
+            "alone_tolerance": 2,
+            "experience_required": 2,
+            "trainability": 4,
+            "family": {
+                "children": 5,
+                "other_dogs": 4,
+                "cats_small_pets": 4
+            },
+            "shedding": 3,
+            "barking": 3,
+            "grooming": 5,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 20,
+                "max": 30
+            },
+            "lifespan_years": {
+                "min": 10,
+                "max": 14
+            }
+        },
+        {
+            "name": "Bull Terrier",
+            "size": "medium",
+            "exercise": {
+                "min_minutes": 60,
+                "ideal_minutes": 90
+            },
+            "energy_level": 4,
+            "mental_stimulation": 4,
+            "apartment_suitability": 3,
+            "yard_need": 3,
+            "alone_tolerance": 3,
+            "experience_required": 4,
+            "trainability": 3,
+            "family": {
+                "children": 4,
+                "other_dogs": 2,
+                "cats_small_pets": 2
+            },
+            "shedding": 3,
+            "barking": 2,
+            "grooming": 2,
+            "climate": {
+                "hot": 4,
+                "warm_mild": 5,
+                "cool": 3,
+                "cold": 2
+            },
+            "weight_lb": {
+                "min": 50,
+                "max": 70
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 13
+            }
+        },
+        {
+            "name": "Miniature Schnauzer",
+            "size": "small_medium",
+            "exercise": {
+                "min_minutes": 45,
+                "ideal_minutes": 60
+            },
+            "energy_level": 4,
+            "mental_stimulation": 4,
+            "apartment_suitability": 4,
+            "yard_need": 2,
+            "alone_tolerance": 3,
+            "experience_required": 2,
+            "trainability": 4,
+            "family": {
+                "children": 4,
+                "other_dogs": 4,
+                "cats_small_pets": 3
+            },
+            "shedding": 1,
+            "barking": 4,
+            "grooming": 4,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 11,
+                "max": 20
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 15
+            }
+        },
+        {
+            "name": "Labrador Retriever",
+            "size": "large",
+            "exercise": {
+                "min_minutes": 60,
+                "ideal_minutes": 90
+            },
+            "energy_level": 5,
+            "mental_stimulation": 4,
+            "apartment_suitability": 3,
+            "yard_need": 4,
+            "alone_tolerance": 2,
+            "experience_required": 2,
+            "trainability": 5,
+            "family": {
+                "children": 5,
+                "other_dogs": 5,
+                "cats_small_pets": 4
+            },
+            "shedding": 4,
+            "barking": 3,
+            "grooming": 2,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 5,
+                "cold": 4
+            },
+            "weight_lb": {
+                "min": 55,
+                "max": 80
+            },
+            "lifespan_years": {
+                "min": 11,
+                "max": 13
+            }
+        },
+        {
+            "name": "Golden Retriever",
+            "size": "large",
+            "exercise": {
+                "min_minutes": 60,
+                "ideal_minutes": 90
+            },
+            "energy_level": 4,
+            "mental_stimulation": 4,
+            "apartment_suitability": 3,
+            "yard_need": 4,
+            "alone_tolerance": 2,
+            "experience_required": 1,
+            "trainability": 5,
+            "family": {
+                "children": 5,
+                "other_dogs": 5,
+                "cats_small_pets": 4
+            },
+            "shedding": 5,
+            "barking": 2,
+            "grooming": 3,
+            "climate": {
+                "hot": 2,
+                "warm_mild": 4,
+                "cool": 5,
+                "cold": 5
+            },
+            "weight_lb": {
+                "min": 55,
+                "max": 75
+            },
+            "lifespan_years": {
+                "min": 10,
+                "max": 12
+            }
+        },
+        {
+            "name": "German Shepherd Dog",
+            "size": "large",
+            "exercise": {
+                "min_minutes": 75,
+                "ideal_minutes": 90
+            },
+            "energy_level": 5,
+            "mental_stimulation": 5,
+            "apartment_suitability": 2,
+            "yard_need": 4,
+            "alone_tolerance": 2,
+            "experience_required": 4,
+            "trainability": 5,
+            "family": {
+                "children": 4,
+                "other_dogs": 3,
+                "cats_small_pets": 3
+            },
+            "shedding": 5,
+            "barking": 4,
+            "grooming": 3,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 5,
+                "cold": 5
+            },
+            "weight_lb": {
+                "min": 50,
+                "max": 90
+            },
+            "lifespan_years": {
+                "min": 7,
+                "max": 10
+            }
+        },
+        {
+            "name": "Rottweiler",
+            "size": "large",
+            "exercise": {
+                "min_minutes": 60,
+                "ideal_minutes": 90
+            },
+            "energy_level": 4,
+            "mental_stimulation": 4,
+            "apartment_suitability": 2,
+            "yard_need": 4,
+            "alone_tolerance": 3,
+            "experience_required": 5,
+            "trainability": 4,
+            "family": {
+                "children": 4,
+                "other_dogs": 2,
+                "cats_small_pets": 3
+            },
+            "shedding": 3,
+            "barking": 2,
+            "grooming": 2,
+            "climate": {
+                "hot": 3,
+                "warm_mild": 5,
+                "cool": 4,
+                "cold": 3
+            },
+            "weight_lb": {
+                "min": 80,
+                "max": 135
+            },
+            "lifespan_years": {
+                "min": 9,
+                "max": 10
+            }
+        },
+        {
+            "name": "Siberian Husky",
+            "size": "medium_large",
+            "exercise": {
+                "min_minutes": 90,
+                "ideal_minutes": 120
+            },
+            "energy_level": 5,
+            "mental_stimulation": 5,
+            "apartment_suitability": 2,
+            "yard_need": 5,
+            "alone_tolerance": 2,
+            "experience_required": 4,
+            "trainability": 3,
+            "family": {
+                "children": 4,
+                "other_dogs": 5,
+                "cats_small_pets": 1
+            },
+            "shedding": 5,
+            "barking": 4,
+            "grooming": 3,
+            "climate": {
+                "hot": 1,
+                "warm_mild": 3,
+                "cool": 5,
+                "cold": 5
+            },
+            "weight_lb": {
+                "min": 35,
+                "max": 60
+            },
+            "lifespan_years": {
+                "min": 12,
+                "max": 14
+            }
+        },
+        {
+            "name": "Doberman Pinscher",
+            "size": "large",
+            "exercise": {
+                "min_minutes": 60,
+                "ideal_minutes": 90
+            },
+            "energy_level": 5,
+            "mental_stimulation": 5,
+            "apartment_suitability": 2,
+            "yard_need": 4,
+            "alone_tolerance": 1,
+            "experience_required": 4,
+            "trainability": 5,
+            "family": {
+                "children": 4,
+                "other_dogs": 3,
+                "cats_small_pets": 3
+            },
+            "shedding": 3,
+            "barking": 3,
+            "grooming": 2,
+            "climate": {
+                "hot": 4,
+                "warm_mild": 5,
+                "cool": 3,
+                "cold": 2
+            },
+            "weight_lb": {
+                "min": 60,
+                "max": 100
+            },
+            "lifespan_years": {
+                "min": 10,
+                "max": 12
+            }
+        }
+    ]
+}
