@@ -166,7 +166,21 @@ def estimate_monthly_cost(breed):
         food_cost = 55
     else:
         food_cost = 70
-    return food_cost
+
+    grooming_level = breed["grooming"]
+
+    grooming_costs = {
+     1: 5,
+     2: 10,
+     3: 20,
+     4: 30,
+     5: 40
+    }
+
+grooming_cost = grooming_costs[grooming_level]
+monthly_cost = food_cost + grooming_cost
+return monthly_cost
+
 
 
 def ask_questions():
