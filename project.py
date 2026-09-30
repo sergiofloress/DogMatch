@@ -177,11 +177,9 @@ def estimate_monthly_cost(breed):
      5: 40
     }
 
-grooming_cost = grooming_costs[grooming_level]
-monthly_cost = food_cost + grooming_cost
-return monthly_cost
-
-
+    grooming_cost = grooming_costs[grooming_level]
+    monthly_cost = food_cost + grooming_cost
+    return monthly_cost
 
 def ask_questions():
     answers = {}
