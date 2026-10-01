@@ -181,6 +181,31 @@ def estimate_monthly_cost(breed):
     monthly_cost = food_cost + grooming_cost
     return monthly_cost
 
+def calculate_budget_score(user_budget, monthly_cost):
+    
+    budget_limits = {
+        "under_100": 100,
+        "100_150": 150,
+        "150_250": 250
+    }
+
+    if user_budget == "250_plus":
+        return 10
+    else:
+        budget_limit = budget_limits[user_budget]
+        budget_margin = budget_limit - monthly_cost
+        budget_margin_ratio = budget_margin / budget_limit
+
+        if budget_margin <= 0:
+            return 0
+        elif budget_margin_ratio <= 0.10:
+            return 3
+        elif budget_margin_ratio <= 0.25:
+            return 7
+        else:
+            return 10
+
+
 def ask_questions():
     answers = {}
     
