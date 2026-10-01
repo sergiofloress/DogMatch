@@ -25,7 +25,12 @@ def main():
         breed
     )
         monthly_cost = estimate_monthly_cost(breed)
-        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost)
+
+        budget_score = calculate_budget_score(
+        answers["monthly_budget"],
+        monthly_cost
+    )
+        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score)
 
 def load_breeds():
     with open("breeds.json") as file:
@@ -182,7 +187,7 @@ def estimate_monthly_cost(breed):
     return monthly_cost
 
 def calculate_budget_score(user_budget, monthly_cost):
-    
+
     budget_limits = {
         "under_100": 100,
         "100_150": 150,
