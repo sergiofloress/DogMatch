@@ -30,7 +30,13 @@ def main():
         answers["monthly_budget"],
         monthly_cost
     )
-        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score)
+        experience_score = calculate_experience_score(
+    answers["experience"],
+    breed
+    )
+        
+        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score)
+
 
 def load_breeds():
     with open("breeds.json") as file:
@@ -209,6 +215,26 @@ def calculate_budget_score(user_budget, monthly_cost):
             return 7
         else:
             return 10
+
+def calculate_experience_score(user_experience, breed):
+    experience_levels = {
+        "first_time": 1,
+        "some": 3,
+        "experienced": 5
+    }
+    experience_level = experience_levels[user_experience]
+    
+    required_experience = breed["experience_required"]
+    
+    experience_difference = required_experience - experience_level
+    if experience_difference <= 0:
+        return 10
+    elif experience_difference <= 1:
+        return 7
+    elif experience_difference <= 2:
+        return 3
+    else:
+        return 0
 
 
 def ask_questions():
