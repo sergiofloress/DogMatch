@@ -35,7 +35,14 @@ def main():
     breed
     )
         
-        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score)
+        family_score = calculate_family_score(
+            answers["children"],
+            answers["other_dogs"],
+            answers["cats_small_pets"],
+            breed
+    )
+        
+        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score, family_score)
 
 
 def load_breeds():
@@ -236,7 +243,57 @@ def calculate_experience_score(user_experience, breed):
     else:
         return 0
 
-
+def calculate_family_score(user_children, user_other_dogs, user_cats_small_pets, breed):
+    children_compatibility = breed["family"]["children"]
+    if user_children == "no":
+        children_score = 4
+        
+    elif user_children == "older_children":
+        if children_compatibility >= 4:
+            children_score = 4
+        elif children_compatibility == 3:
+                children_score = 3
+        else:
+            children_score = 1
+    
+    elif user_children == "young_children":
+        if children_compatibility >= 5:
+            children_score = 4
+        elif children_compatibility == 4:
+            children_score = 3
+        elif children_compatibility == 3:
+            children_score = 1
+        else:
+            children_score = 0
+    
+    dogs_compatibility = breed["family"]["other_dogs"]
+    if user_other_dogs == "no":
+        dogs_score = 3
+        
+    elif user_other_dogs == "yes":
+        if dogs_compatibility >= 4:
+            dogs_score = 3
+        elif dogs_compatibility == 3:
+            dogs_score = 2
+        else:
+            dogs_score = 0
+    
+    cats_compatibility = breed["family"]["cats_small_pets"]
+    
+    if user_cats_small_pets == "no":
+        cats_score = 3
+    
+    elif user_cats_small_pets == "yes":
+        if cats_compatibility >= 4:
+            cats_score = 3
+        elif cats_compatibility == 3:
+                cats_score = 2
+        else:
+                cats_score = 0
+    
+    family_score = children_score + dogs_score + cats_score
+    return family_score
+    
 def ask_questions():
     answers = {}
     
