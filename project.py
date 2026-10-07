@@ -47,8 +47,17 @@ def main():
             breed
     )
         
+        barking_score = calculate_barking_score(
+            answers["barking_tolerance"],
+            breed
+    )
         
-        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score, family_score, shedding_score)
+        size_score = calculate_size_score(
+            answers["size_preference"],
+            breed
+    )
+        
+        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score, family_score, shedding_score, barking_score, size_score)
     
 def load_breeds():
     with open("breeds.json") as file:
@@ -323,8 +332,54 @@ def calculate_shedding_score(user_shedding, breed):
         else:
             return 0
     
+def calculate_barking_score(user_barking, breed):
+    barking_level = breed["barking"]
+
+    if user_barking == "dont_mind":
+        return 3
+
+    elif user_barking == "moderate":
+        if barking_level <= 3:
+            return 3
+        elif barking_level == 4:
+            return 2
+        else:
+            return 1
+
+    elif user_barking == "low":
+        if barking_level == 2:
+            return 3
+        elif barking_level == 3:
+            return 2
+        elif barking_level == 4:
+            return 1
+        else:
+            return 0
     
-    
+def calculate_size_score(user_size, breed):
+    breed_size = breed["size"]
+
+    if user_size == "no_preference":
+        return 2
+
+    size_levels = {
+        "small": 1,
+        "small_medium": 1.5,
+        "medium": 2,
+        "medium_large": 2.5,
+        "large": 3
+    }
+
+    size_difference = abs(
+        size_levels[user_size] - size_levels[breed_size]
+    )
+
+    if size_difference == 0:
+        return 2
+    elif size_difference <= 1:
+        return 1
+    else:
+        return 0
     
 def ask_questions():
     answers = {}
