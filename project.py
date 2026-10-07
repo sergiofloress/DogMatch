@@ -25,7 +25,7 @@ def main():
         breed
     )
         monthly_cost = estimate_monthly_cost(breed)
-
+    
         budget_score = calculate_budget_score(
         answers["monthly_budget"],
         monthly_cost
@@ -42,9 +42,14 @@ def main():
             breed
     )
         
-        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score, family_score)
-
-
+        shedding_score = calculate_shedding_score(
+            answers["shedding_tolerance"],
+            breed
+    )
+        
+        
+        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score, family_score, shedding_score)
+    
 def load_breeds():
     with open("breeds.json") as file:
         data = json.load(file)
@@ -293,6 +298,33 @@ def calculate_family_score(user_children, user_other_dogs, user_cats_small_pets,
     
     family_score = children_score + dogs_score + cats_score
     return family_score
+    
+def calculate_shedding_score(user_shedding, breed):
+    shedding_level = breed["shedding"]
+    
+    if user_shedding == "dont mind":
+        return 5
+    
+    elif user_shedding == "moderate":
+        if shedding_level <= 3:
+            return 5
+        if shedding_level == 4:
+            return 3
+        else:
+            return 1
+    
+    elif user_shedding == "very_little":
+        if shedding_level == 1:
+            return 5
+        if shedding_level == 2:
+            return 4
+        if shedding_level == 3:
+            return 2
+        else:
+            return 0
+    
+    
+    
     
 def ask_questions():
     answers = {}
