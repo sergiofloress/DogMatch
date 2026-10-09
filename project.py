@@ -73,9 +73,21 @@ def main():
 )
 
         results.append({
-        "breed": breed,
-        "score": total_score,
-        "monthly_cost": monthly_cost
+    "breed": breed,
+    "score": total_score,
+    "monthly_cost": monthly_cost,
+    "scores": {
+        "exercise": exercise_score,
+        "housing": housing_score,
+        "alone": alone_score,
+        "climate": climate_score,
+        "budget": budget_score,
+        "experience": experience_score,
+        "family": family_score,
+        "shedding": shedding_score,
+        "barking": barking_score,
+        "size": size_score
+    }
 })
     
     results.sort(
@@ -87,12 +99,70 @@ def main():
     print("\nTOP 5 DOG MATCHES")
 
     for index, result in enumerate(top_five, start=1):
+        strengths, watch_out = generate_match_reasons(result["scores"])
         print(
         f"{index}. {result['breed']['name']} - "
-        f"{result['score']}/100 - "
+        f"{result['score']:g}/100 - "
         f"Estimated monthly cost: ${result['monthly_cost']}"
     )
-    
+        print("   Strong matches: " + ", ".join(strengths))
+
+        if watch_out:
+            print("   Watch out for: " + watch_out)
+        else:
+            print("   No major trade-offs based on your preferences.")
+        
+def generate_match_reasons(scores):
+    maximum_scores = {
+        "exercise": 20,
+        "housing": 15,
+        "alone": 15,
+        "climate": 10,
+        "budget": 10,
+        "experience": 10,
+        "family": 10,
+        "shedding": 5,
+        "barking": 3,
+        "size": 2
+    }
+
+    labels = {
+        "exercise": "exercise availability",
+        "housing": "living situation",
+        "alone": "time spent alone",
+        "climate": "climate",
+        "budget": "monthly budget",
+        "experience": "dog experience",
+        "family": "family and pets",
+        "shedding": "shedding preference",
+        "barking": "barking tolerance",
+        "size": "preferred dog size"
+    }
+
+    percentages = []
+
+    for category, score in scores.items():
+        percentage = score / maximum_scores[category]
+        percentages.append((category, percentage))
+
+    percentages.sort(
+        key=lambda item: item[1],
+        reverse=True
+    )
+
+    strengths = [
+        labels[category]
+        for category, percentage in percentages[:3]
+    ]
+
+    weakest_category, weakest_percentage = percentages[-1]
+
+    if weakest_percentage < 0.8:
+        watch_out = labels[weakest_category]
+    else:
+        watch_out = None
+
+    return strengths, watch_out
     
 def load_breeds():
     with open("breeds.json") as file:
@@ -670,24 +740,7 @@ def ask_questions():
     barking_options
 )
     
-# Question 15: Breed type
-    print("\nEXPERIENCE & PREFERENCES")
-    print("1. Purebred")
-    print("2. Mixed breed")
-    print("3. Open to both")
-    
-    breed_type_options = {
-    "1": "purebred",
-    "2": "mixed_breed",
-    "3": "both"
-    }
-    
-    answers["breed_type"] = get_valid_option(
-    "\nWhat type of dog are you interested in? ",
-    breed_type_options
-)
-    
-# Question 16: Monthly budget
+# Question 15: Monthly budget
     print("\nBUDGET")
     print("1. Under $100")
     print("2. $100–$150")
