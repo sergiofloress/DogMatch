@@ -6,6 +6,8 @@ def main():
     
     answers = ask_questions()
     
+    results = []
+    
     for breed in breeds:
         exercise_score = calculate_exercise_score(
         answers["exercise"],
@@ -57,7 +59,40 @@ def main():
             breed
     )
         
-        print(breed["name"], exercise_score, housing_score, alone_score, climate_score, monthly_cost, budget_score, experience_score, family_score, shedding_score, barking_score, size_score)
+        total_score = (
+    exercise_score
+    + housing_score
+    + alone_score
+    + climate_score
+    + budget_score
+    + experience_score
+    + family_score
+    + shedding_score
+    + barking_score
+    + size_score
+)
+
+        results.append({
+        "breed": breed,
+        "score": total_score,
+        "monthly_cost": monthly_cost
+})
+    
+    results.sort(
+    key=lambda result: result["score"],
+    reverse=True
+)
+    top_five = results[:5]
+    
+    print("\nTOP 5 DOG MATCHES")
+
+    for index, result in enumerate(top_five, start=1):
+        print(
+        f"{index}. {result['breed']['name']} - "
+        f"{result['score']}/100 - "
+        f"Estimated monthly cost: ${result['monthly_cost']}"
+    )
+    
     
 def load_breeds():
     with open("breeds.json") as file:
