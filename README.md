@@ -19,15 +19,13 @@ For example, a breed can fit someone's home, exercise availability, and budget v
 
 When the program starts, it loads the dog breed information stored in `breeds.json`.
 
-The user then answers 15 questions related to:
+The user then answers 13 questions related to:
 
 - Type of home
 - Yard size
 - Climate
 - Daily exercise availability
-- Activity level
 - Time the dog will spend alone
-- Training time
 - Children in the home
 - Other dogs
 - Cats or small pets
@@ -232,7 +230,7 @@ The current version has four test functions.
 
 At the time of writing, all four tests pass.
 
-The tests are useful because they allow me to check important parts of the scoring system without going through all 15 questionnaire questions manually.
+The tests are useful because they allow me to check important parts of the scoring system without going through all 13 questionnaire questions manually.
 
 ## Running DogMatch
 
