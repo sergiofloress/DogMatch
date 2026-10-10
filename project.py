@@ -416,7 +416,7 @@ def calculate_family_score(user_children, user_other_dogs, user_cats_small_pets,
 def calculate_shedding_score(user_shedding, breed):
     shedding_level = breed["shedding"]
     
-    if user_shedding == "dont mind":
+    if user_shedding == "dont_mind":
         return 5
     
     elif user_shedding == "moderate":
@@ -566,26 +566,7 @@ def ask_questions():
     exercise_options
 )
     
-# Question 5: Active lifestyle
-    print("\nLIFESTYLE")
-    print("1. Low")
-    print("2. Moderate")
-    print("3. Active")
-    print("4. Very Active")
-    
-    activity_options = {
-    "1": "low",
-    "2": "moderate",
-    "3": "active",
-    "4": "very_active"
-    }
-        
-    answers["activity"] = get_valid_option(
-    "\nHow active is your lifestyle? ",
-    activity_options
-)
-    
-# Question 6: Alone time
+# Question 5: Alone time
     print("\nLIFESTYLE")
     print("1. 0–2 hours")
     print("2. 3–5 hours")
@@ -604,26 +585,7 @@ def ask_questions():
     alone_options
 )
     
-# Question 7: Training time
-    print("\nLIFESTYLE")
-    print("1. Very little")
-    print("2. Some")
-    print("3. Regular")
-    print("4. A lot")
-    
-    training_options = {
-    "1": "very_little",
-    "2": "some",
-    "3": "regular",
-    "4": "a_lot"
-    }
-    
-    answers["training_time"] = get_valid_option(
-    "\nHow much time can you dedicate to training? ",
-    training_options
-)
-    
-# Question 8: Children at Home
+# Question 6: Children at Home
     print("\nFAMILY & PETS")
     print("1. No")
     print("2. Older children")
@@ -640,7 +602,7 @@ def ask_questions():
     children_options
 )
     
-# Question 9: Other dogs
+# Question 7: Other dogs
     print("\nFAMILY & PETS")
     print("1. No")
     print("2. Yes")
@@ -655,7 +617,7 @@ def ask_questions():
     dogs_options
 )
     
-# Question 10: Small pets
+# Question 8: Small pets
     print("\nFAMILY & PETS")
     print("1. No")
     print("2. Yes")
@@ -670,7 +632,7 @@ def ask_questions():
     small_pets_options
 )
     
-# Question 11: Dog experience
+# Question 9: Dog experience
     print("\nEXPERIENCE & PREFERENCES")
     print("1. First-time owner")
     print("2. Some experience")
@@ -687,7 +649,7 @@ def ask_questions():
     experience_options
 )
     
-# Question 12: Size preference
+# Question 10: Size preference
     print("\nEXPERIENCE & PREFERENCES")
     print("1. Small")
     print("2. Medium")
@@ -706,7 +668,7 @@ def ask_questions():
     size_options
 )
     
-# Question 13: Shedding tolerance
+# Question 11: Shedding tolerance
     print("\nEXPERIENCE & PREFERENCES")
     print("1. Very little")
     print("2. Moderate")
@@ -723,7 +685,7 @@ def ask_questions():
     shedding_options
 )
     
-# Question 14: Barking tolerance
+# Question 12: Barking tolerance
     print("\nEXPERIENCE & PREFERENCES")
     print("1. Low")
     print("2. Moderate")
@@ -740,7 +702,7 @@ def ask_questions():
     barking_options
 )
     
-# Question 15: Monthly budget
+# Question 13: Monthly budget
     print("\nBUDGET")
     print("1. Under $100")
     print("2. $100–$150")
